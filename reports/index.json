@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261201-211348-e6q1",
+      "title": "M Ô L Ô T O F, Phenom I",
+      "commanders": [
+        "M Ô L Ô T O F",
+        "Phenom I"
+      ],
+      "guild": {
+        "id": "E377E769-5DBB-46EC-8DF5-07253C9A46DB",
+        "name": "Death By Tea",
+        "tag": "CUP"
+      },
+      "dateStart": "2026-12-01T21:13:48.000Z",
+      "dateEnd": "2026-12-01T21:42:18.550Z",
+      "dateLabel": "01/12/2026, 21:13:48 - 01/12/2026, 21:42:18",
+      "url": "https://BattlebugxD.github.io/number1/?report=20261201-211348-e6q1",
+      "publishedBy": "BattlebugxD",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 82,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Deimos",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 34
+      }
+    },
+    {
       "id": "20261130-200756-6n6e",
       "title": "Just Mad N Fluffy",
       "commanders": [
