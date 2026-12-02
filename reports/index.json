@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261202-203949-jzmh",
+      "title": "Tôrîe",
+      "commanders": [
+        "Tôrîe"
+      ],
+      "guild": {
+        "id": "08F57AD2-473C-E511-A343-AC162DAE0BED",
+        "name": "Heavy Loot Bag",
+        "tag": "Salt"
+      },
+      "dateStart": "2026-12-02T20:39:49.000Z",
+      "dateEnd": "2026-12-02T21:30:50.483Z",
+      "dateLabel": "02/12/2026, 20:39:49 - 02/12/2026, 21:30:50",
+      "url": "https://BattlebugxD.github.io/number1/?report=20261202-203949-jzmh",
+      "publishedBy": "BattlebugxD",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 39,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 18,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 32
+      }
+    },
     {
       "id": "20261201-211348-e6q1",
       "title": "M Ô L Ô T O F, Phenom I",
