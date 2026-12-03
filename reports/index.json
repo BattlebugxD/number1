@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261203-195419-xziq",
+      "title": "Just Mad N Fluffy",
+      "commanders": [
+        "Just Mad N Fluffy"
+      ],
+      "guild": {
+        "id": "E9CA4625-839C-E711-80D5-E83935B5B44D",
+        "name": "Night Out With Friends",
+        "tag": "XO"
+      },
+      "dateStart": "2026-12-03T19:54:19.000Z",
+      "dateEnd": "2026-12-03T20:35:04.090Z",
+      "dateLabel": "03/12/2026, 19:54:19 - 03/12/2026, 20:35:04",
+      "url": "https://BattlebugxD.github.io/number1/?report=20261203-195419-xziq",
+      "publishedBy": "BattlebugxD",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 25,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 31
+      }
+    },
+    {
       "id": "20261202-203949-jzmh",
       "title": "Tôrîe",
       "commanders": [
