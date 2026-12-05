@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261205-214044-wq9v",
+      "title": "Draíochta Rí, Enemy Thorn",
+      "commanders": [
+        "Draíochta Rí",
+        "Enemy Thorn"
+      ],
+      "guild": {
+        "id": "E9CA4625-839C-E711-80D5-E83935B5B44D",
+        "name": "Night Out With Friends",
+        "tag": "XO"
+      },
+      "dateStart": "2026-12-05T21:40:44.000Z",
+      "dateEnd": "2026-12-05T22:14:53.096Z",
+      "dateLabel": "05/12/2026, 21:40:44 - 05/12/2026, 22:14:53",
+      "url": "https://BattlebugxD.github.io/number1/?report=20261205-214044-wq9v",
+      "publishedBy": "BattlebugxD",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 53,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 35,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261204-232841-532w",
       "title": "Draíochta Rí",
       "commanders": [
