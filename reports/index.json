@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261204-232841-532w",
+      "title": "Draíochta Rí",
+      "commanders": [
+        "Draíochta Rí"
+      ],
+      "guild": {
+        "id": "08F57AD2-473C-E511-A343-AC162DAE0BED",
+        "name": "Heavy Loot Bag",
+        "tag": "Salt"
+      },
+      "dateStart": "2026-12-04T23:28:41.000Z",
+      "dateEnd": "2026-12-04T23:49:54.934Z",
+      "dateLabel": "04/12/2026, 23:28:41 - 04/12/2026, 23:49:54",
+      "url": "https://BattlebugxD.github.io/number1/?report=20261204-232841-532w",
+      "publishedBy": "BattlebugxD",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 101,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 14
+      }
+    },
+    {
       "id": "20261203-195419-xziq",
       "title": "Just Mad N Fluffy",
       "commanders": [
