@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261216-201740-l6iq",
+      "title": "Tôrîe",
+      "commanders": [
+        "Tôrîe"
+      ],
+      "guild": {
+        "id": "08F57AD2-473C-E511-A343-AC162DAE0BED",
+        "name": "Heavy Loot Bag",
+        "tag": "Salt"
+      },
+      "dateStart": "2026-12-16T20:17:40.000Z",
+      "dateEnd": "2026-12-16T21:00:41.474Z",
+      "dateLabel": "16/12/2026, 20:17:40 - 16/12/2026, 21:00:41",
+      "url": "https://BattlebugxD.github.io/number1/?report=20261216-201740-l6iq",
+      "publishedBy": "BattlebugxD",
+      "summary": {
+        "borderlandsPct": 0.06818181818181818,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 41,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261215-210709-e95w",
       "title": "Battleplug",
       "commanders": [
