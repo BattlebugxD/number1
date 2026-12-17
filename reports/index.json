@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261217-205827-csba",
+      "title": "Karluk B",
+      "commanders": [
+        "Karluk B"
+      ],
+      "guild": {
+        "id": "08F57AD2-473C-E511-A343-AC162DAE0BED",
+        "name": "Heavy Loot Bag",
+        "tag": "Salt"
+      },
+      "dateStart": "2026-12-17T20:58:27.000Z",
+      "dateEnd": "2026-12-17T21:48:56.683Z",
+      "dateLabel": "17/12/2026, 20:58:27 - 17/12/2026, 21:48:56",
+      "url": "https://BattlebugxD.github.io/number1/?report=20261217-205827-csba",
+      "publishedBy": "BattlebugxD",
+      "summary": {
+        "borderlandsPct": 0.24528301886792453,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 40,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 13,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261216-201740-l6iq",
       "title": "Tôrîe",
       "commanders": [
